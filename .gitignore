@@ -1,0 +1,56 @@
+# Local secrets and configuration
+.env*
+!.env.example
+config/*
+!config/.gitkeep
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.mobileconfig
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Frontend/tooling
+node_modules/
+.npm/
+.vite/
+
+# Runtime data, uploads, logs, local databases and models
+.tmp/
+.cache/
+runtime/
+uploads/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
